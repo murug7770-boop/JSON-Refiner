@@ -1,0 +1,131 @@
+<!doctype html>
+<html
+	lang="en"
+	style="
+		margin: 0;
+		padding: 0;
+		min-height: 100%;
+		display: flex;
+		flex-direction: column;
+	"
+>
+	<head>
+		<meta charset="utf-8" />
+		<meta
+			name="viewport"
+			content="width=device-width, initial-scale=1, shrink-to-fit=no"
+		/>
+		<meta property="og:title" content="Gradio" />
+		<meta property="og:type" content="website" />
+		<meta property="og:url" content="{url}" />
+		<meta property="og:description" content="Click to try out the app!" />
+		<meta
+			property="og:image"
+			content="https://raw.githubusercontent.com/gradio-app/gradio/main/js/_website/src/lib/assets/img/header-image.jpg"
+		/>
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:creator" content="@Gradio" />
+		<meta name="twitter:title" content="Gradio" />
+		<meta name="twitter:description" content="Click to try out the app!" />
+		<meta
+			name="twitter:image"
+			content="https://raw.githubusercontent.com/gradio-app/gradio/main/js/_website/src/lib/assets/img/header-image.jpg"
+		/>
+
+		<style>
+			:root {
+				--bg: white;
+				--col:   #27272a;
+				--bg-dark: #0f0f11;
+				--col-dark: #f4f4f5;
+			}
+
+
+			body {
+				background: var(--bg);
+				color: var(--col);
+				font-family: Arial, Helvetica, sans-serif;
+			}
+
+			@media (prefers-color-scheme: dark) {
+				body {
+					background: var(--bg-dark);
+					color: var(--col-dark);
+				}
+			}
+		</style>
+
+		<meta property="og:url" content="https://gradio.app/" />
+		<meta property="og:type" content="website" />
+		<meta property="og:image" content="" />
+		<meta property="og:title" content="Gradio" />
+		<meta
+			property="og:description"
+			content=""
+		/>
+		<meta name="twitter:card" content="summary_large_image" />
+		<meta name="twitter:creator" content="@teamGradio" />
+		<meta name="twitter:title" content="Gradio" />
+		<meta
+			name="twitter:description"
+			content=""
+		/>
+		<meta name="twitter:image" content="" />
+
+		<script>window.gradio_config = {"version":"5.50.0","api_prefix":"/gradio_api","mode":"blocks","app_id":136472531418551589,"dev_mode":false,"vibe_mode":false,"analytics_enabled":true,"components":[{"id":78,"type":"markdown","props":{"value":"# JSON Refiner Advanced","show_label":false,"rtl":false,"latex_delimiters":[{"left":"$$","right":"$$","display":true}],"visible":true,"elem_classes":[],"preserved_by_key":["value"],"sanitize_html":true,"line_breaks":false,"header_links":false,"show_copy_button":false,"container":false,"padding":false,"name":"markdown","_selectable":false},"skip_api":false,"component_class_id":"543eb5f8dcfca947ba66ab196db059c79cdca82621b183bfcd8bbe4afebcd005","key":null,"api_info":{"type":"string"},"api_info_as_input":{"type":"string"},"api_info_as_output":{"type":"string"},"example_inputs":"# Hello!"},{"id":79,"type":"tabitem","props":{"label":"Core Refining","visible":true,"interactive":true,"preserved_by_key":[],"render_children":false,"name":"tab"},"skip_api":true,"component_class_id":"50cebf6c1ab5a230766014a0047026712a25674fc1ac94d0310963ce1423abb0","key":null},{"id":80,"type":"textbox","props":{"type":"text","lines":10,"label":"Key Value Input","show_label":true,"container":true,"min_width":160,"visible":true,"autofocus":false,"autoscroll":true,"elem_classes":[],"preserved_by_key":["value"],"rtl":false,"show_copy_button":false,"submit_btn":false,"stop_btn":false,"name":"textbox","_selectable":false},"skip_api":false,"component_class_id":"9662103783aaa2c9d411262219a021534ef712eba183b6b1911957c1aa61468e","key":null,"api_info":{"type":"string"},"api_info_as_input":{"type":"string"},"api_info_as_output":{"type":"string"},"example_inputs":"Hello!!"},{"id":81,"type":"radio","props":{"choices":[["snake_case","snake_case"],["camelCase","camelCase"],["kebab-case","kebab-case"],["PascalCase","PascalCase"]],"value":"snake_case","type":"value","label":"Case Style","show_label":true,"container":true,"min_width":160,"visible":true,"elem_classes":[],"preserved_by_key":["value"],"rtl":false,"name":"radio","_selectable":false},"skip_api":false,"component_class_id":"4fb3434666e793d2642c1bd7f4eec1b66dbddc6730298cfe2d56035347da0a6b","key":null,"api_info":{"enum":["snake_case","camelCase","kebab-case","PascalCase"],"title":"Radio","type":"string"},"api_info_as_input":{"enum":["snake_case","camelCase","kebab-case","PascalCase"],"title":"Radio","type":"string"},"api_info_as_output":{"enum":["snake_case","camelCase","kebab-case","PascalCase"],"title":"Radio","type":"string"},"example_inputs":"snake_case"},{"id":82,"type":"checkbox","props":{"value":false,"label":"Remove Nulls","show_label":true,"container":true,"min_width":160,"visible":true,"elem_classes":[],"preserved_by_key":["value"],"name":"checkbox","_selectable":false},"skip_api":false,"component_class_id":"fa510f28c2643d8d46e36b7cfc205391ce6feb9bc165491a42a1ee8e235e526f","key":null,"api_info":{"type":"boolean"},"api_info_as_input":{"type":"boolean"},"api_info_as_output":{"type":"boolean"},"example_inputs":true},{"id":83,"type":"checkbox","props":{"value":false,"label":"Flatten JSON","show_label":true,"container":true,"min_width":160,"visible":true,"elem_classes":[],"preserved_by_key":["value"],"name":"checkbox","_selectable":false},"skip_api":false,"component_class_id":"fa510f28c2643d8d46e36b7cfc205391ce6feb9bc165491a42a1ee8e235e526f","key":null,"api_info":{"type":"boolean"},"api_info_as_input":{"type":"boolean"},"api_info_as_output":{"type":"boolean"},"example_inputs":true},{"id":84,"type":"code","props":{"language":"json","lines":5,"show_label":true,"container":true,"min_width":160,"visible":true,"elem_classes":[],"preserved_by_key":["value"],"wrap_lines":false,"show_line_numbers":true,"autocomplete":false,"name":"code","_selectable":false},"skip_api":false,"component_class_id":"41771a3b5c34600da3cbf8288be9d4e9f96fda2ce645af1e1b879c71182cbcf1","key":null,"api_info":{"type":"string"},"api_info_as_input":{"type":"string"},"api_info_as_output":{"type":"string"},"example_inputs":"print(\u0027Hello World\u0027)"},{"id":85,"type":"button","props":{"value":"Refine","variant":"secondary","size":"lg","visible":true,"interactive":true,"elem_classes":[],"preserved_by_key":["value"],"name":"button","_selectable":false},"skip_api":true,"component_class_id":"d94e42bc0de64d88926a97585021956fe523296790198ad29a92dcb81a90b02d","key":null},{"id":86,"type":"form","props":{"scale":0,"min_width":0,"preserved_by_key":[],"name":"form"},"skip_api":true,"component_class_id":"40d4832c92b433558cfc7a2a218841dc7dec54c8c9f9470aa3fca95c935b8614","key":null},{"id":87,"type":"tabitem","props":{"label":"Validation","visible":true,"interactive":true,"preserved_by_key":[],"render_children":false,"name":"tab"},"skip_api":true,"component_class_id":"50cebf6c1ab5a230766014a0047026712a25674fc1ac94d0310963ce1423abb0","key":null},{"id":88,"type":"code","props":{"language":"json","lines":5,"label":"JSON","show_label":true,"container":true,"min_width":160,"visible":true,"elem_classes":[],"preserved_by_key":["value"],"wrap_lines":false,"show_line_numbers":true,"autocomplete":false,"name":"code","_selectable":false},"skip_api":false,"component_class_id":"41771a3b5c34600da3cbf8288be9d4e9f96fda2ce645af1e1b879c71182cbcf1","key":null,"api_info":{"type":"string"},"api_info_as_input":{"type":"string"},"api_info_as_output":{"type":"string"},"example_inputs":"print(\u0027Hello World\u0027)"},{"id":89,"type":"code","props":{"language":"json","lines":5,"label":"Schema","show_label":true,"container":true,"min_width":160,"visible":true,"elem_classes":[],"preserved_by_key":["value"],"wrap_lines":false,"show_line_numbers":true,"autocomplete":false,"name":"code","_selectable":false},"skip_api":false,"component_class_id":"41771a3b5c34600da3cbf8288be9d4e9f96fda2ce645af1e1b879c71182cbcf1","key":null,"api_info":{"type":"string"},"api_info_as_input":{"type":"string"},"api_info_as_output":{"type":"string"},"example_inputs":"print(\u0027Hello World\u0027)"},{"id":90,"type":"textbox","props":{"type":"text","lines":1,"show_label":true,"container":true,"min_width":160,"visible":true,"autofocus":false,"autoscroll":true,"elem_classes":[],"preserved_by_key":["value"],"rtl":false,"show_copy_button":false,"submit_btn":false,"stop_btn":false,"name":"textbox","_selectable":false},"skip_api":false,"component_class_id":"9662103783aaa2c9d411262219a021534ef712eba183b6b1911957c1aa61468e","key":null,"api_info":{"type":"string"},"api_info_as_input":{"type":"string"},"api_info_as_output":{"type":"string"},"example_inputs":"Hello!!"},{"id":91,"type":"button","props":{"value":"Validate","variant":"secondary","size":"lg","visible":true,"interactive":true,"elem_classes":[],"preserved_by_key":["value"],"name":"button","_selectable":false},"skip_api":true,"component_class_id":"d94e42bc0de64d88926a97585021956fe523296790198ad29a92dcb81a90b02d","key":null},{"id":92,"type":"form","props":{"scale":0,"min_width":0,"preserved_by_key":[],"name":"form"},"skip_api":true,"component_class_id":"40d4832c92b433558cfc7a2a218841dc7dec54c8c9f9470aa3fca95c935b8614","key":null},{"id":93,"type":"tabitem","props":{"label":"Merge JSON","visible":true,"interactive":true,"preserved_by_key":[],"render_children":false,"name":"tab"},"skip_api":true,"component_class_id":"50cebf6c1ab5a230766014a0047026712a25674fc1ac94d0310963ce1423abb0","key":null},{"id":94,"type":"code","props":{"language":"json","lines":5,"label":"JSON 1","show_label":true,"container":true,"min_width":160,"visible":true,"elem_classes":[],"preserved_by_key":["value"],"wrap_lines":false,"show_line_numbers":true,"autocomplete":false,"name":"code","_selectable":false},"skip_api":false,"component_class_id":"41771a3b5c34600da3cbf8288be9d4e9f96fda2ce645af1e1b879c71182cbcf1","key":null,"api_info":{"type":"string"},"api_info_as_input":{"type":"string"},"api_info_as_output":{"type":"string"},"example_inputs":"print(\u0027Hello World\u0027)"},{"id":95,"type":"code","props":{"language":"json","lines":5,"label":"JSON 2","show_label":true,"container":true,"min_width":160,"visible":true,"elem_classes":[],"preserved_by_key":["value"],"wrap_lines":false,"show_line_numbers":true,"autocomplete":false,"name":"code","_selectable":false},"skip_api":false,"component_class_id":"41771a3b5c34600da3cbf8288be9d4e9f96fda2ce645af1e1b879c71182cbcf1","key":null,"api_info":{"type":"string"},"api_info_as_input":{"type":"string"},"api_info_as_output":{"type":"string"},"example_inputs":"print(\u0027Hello World\u0027)"},{"id":96,"type":"code","props":{"language":"json","lines":5,"label":"JSON 3","show_label":true,"container":true,"min_width":160,"visible":true,"elem_classes":[],"preserved_by_key":["value"],"wrap_lines":false,"show_line_numbers":true,"autocomplete":false,"name":"code","_selectable":false},"skip_api":false,"component_class_id":"41771a3b5c34600da3cbf8288be9d4e9f96fda2ce645af1e1b879c71182cbcf1","key":null,"api_info":{"type":"string"},"api_info_as_input":{"type":"string"},"api_info_as_output":{"type":"string"},"example_inputs":"print(\u0027Hello World\u0027)"},{"id":97,"type":"code","props":{"language":"json","lines":5,"show_label":true,"container":true,"min_width":160,"visible":true,"elem_classes":[],"preserved_by_key":["value"],"wrap_lines":false,"show_line_numbers":true,"autocomplete":false,"name":"code","_selectable":false},"skip_api":false,"component_class_id":"41771a3b5c34600da3cbf8288be9d4e9f96fda2ce645af1e1b879c71182cbcf1","key":null,"api_info":{"type":"string"},"api_info_as_input":{"type":"string"},"api_info_as_output":{"type":"string"},"example_inputs":"print(\u0027Hello World\u0027)"},{"id":98,"type":"button","props":{"value":"Merge","variant":"secondary","size":"lg","visible":true,"interactive":true,"elem_classes":[],"preserved_by_key":["value"],"name":"button","_selectable":false},"skip_api":true,"component_class_id":"d94e42bc0de64d88926a97585021956fe523296790198ad29a92dcb81a90b02d","key":null},{"id":99,"type":"tabitem","props":{"label":"Flatten / Unflatten","visible":true,"interactive":true,"preserved_by_key":[],"render_children":false,"name":"tab"},"skip_api":true,"component_class_id":"50cebf6c1ab5a230766014a0047026712a25674fc1ac94d0310963ce1423abb0","key":null},{"id":100,"type":"code","props":{"language":"json","lines":5,"show_label":true,"container":true,"min_width":160,"visible":true,"elem_classes":[],"preserved_by_key":["value"],"wrap_lines":false,"show_line_numbers":true,"autocomplete":false,"name":"code","_selectable":false},"skip_api":false,"component_class_id":"41771a3b5c34600da3cbf8288be9d4e9f96fda2ce645af1e1b879c71182cbcf1","key":null,"api_info":{"type":"string"},"api_info_as_input":{"type":"string"},"api_info_as_output":{"type":"string"},"example_inputs":"print(\u0027Hello World\u0027)"},{"id":101,"type":"radio","props":{"choices":[["Flatten","Flatten"],["Unflatten","Unflatten"]],"type":"value","show_label":true,"container":true,"min_width":160,"visible":true,"elem_classes":[],"preserved_by_key":["value"],"rtl":false,"name":"radio","_selectable":false},"skip_api":false,"component_class_id":"4fb3434666e793d2642c1bd7f4eec1b66dbddc6730298cfe2d56035347da0a6b","key":null,"api_info":{"enum":["Flatten","Unflatten"],"title":"Radio","type":"string"},"api_info_as_input":{"enum":["Flatten","Unflatten"],"title":"Radio","type":"string"},"api_info_as_output":{"enum":["Flatten","Unflatten"],"title":"Radio","type":"string"},"example_inputs":"Flatten"},{"id":102,"type":"code","props":{"language":"json","lines":5,"show_label":true,"container":true,"min_width":160,"visible":true,"elem_classes":[],"preserved_by_key":["value"],"wrap_lines":false,"show_line_numbers":true,"autocomplete":false,"name":"code","_selectable":false},"skip_api":false,"component_class_id":"41771a3b5c34600da3cbf8288be9d4e9f96fda2ce645af1e1b879c71182cbcf1","key":null,"api_info":{"type":"string"},"api_info_as_input":{"type":"string"},"api_info_as_output":{"type":"string"},"example_inputs":"print(\u0027Hello World\u0027)"},{"id":103,"type":"button","props":{"value":"Transform","variant":"secondary","size":"lg","visible":true,"interactive":true,"elem_classes":[],"preserved_by_key":["value"],"name":"button","_selectable":false},"skip_api":true,"component_class_id":"d94e42bc0de64d88926a97585021956fe523296790198ad29a92dcb81a90b02d","key":null},{"id":104,"type":"form","props":{"scale":0,"min_width":0,"preserved_by_key":[],"name":"form"},"skip_api":true,"component_class_id":"40d4832c92b433558cfc7a2a218841dc7dec54c8c9f9470aa3fca95c935b8614","key":null},{"id":105,"type":"tabs","props":{"visible":true,"preserved_by_key":[],"name":"tabs"},"skip_api":true,"component_class_id":"22dbb3f249d0ebfccaf6679c6fddf2a5c3a3deaaebf43709589d9f325a4e053e","key":null}],"css":"","connect_heartbeat":false,"js":"","head":"","title":"Gradio","space_id":null,"enable_queue":true,"show_error":false,"show_api":true,"is_colab":true,"max_file_size":null,"stylesheets":["https://fonts.googleapis.com/css2?family=Source+Sans+Pro:wght@400;600\u0026display=swap"],"theme":"default","protocol":"sse_v3","body_css":{"body_background_fill":"white","body_text_color":"#27272a","body_background_fill_dark":"#0f0f11","body_text_color_dark":"#f4f4f5"},"fill_height":false,"fill_width":false,"theme_hash":"2fa39f6df94156f7ef9d84370dbb2657d672827c75f082ac995879c32290c5ca","pwa":false,"pages":[["","Home",true]],"page":{"":{"layout":{"id":77,"children":[{"id":78},{"id":105,"children":[{"id":79,"children":[{"id":86,"children":[{"id":80},{"id":81},{"id":82},{"id":83}]},{"id":84},{"id":85}]},{"id":87,"children":[{"id":88},{"id":89},{"id":92,"children":[{"id":90}]},{"id":91}]},{"id":93,"children":[{"id":94},{"id":95},{"id":96},{"id":97},{"id":98}]},{"id":99,"children":[{"id":100},{"id":104,"children":[{"id":101}]},{"id":102},{"id":103}]}]}]},"components":[78,79,80,81,82,83,84,85,86,87,88,89,90,91,92,93,94,95,96,97,98,99,100,101,102,103,104,105],"dependencies":[0,1,2,3]}},"mcp_server":false,"i18n_translations":null,"dependencies":[{"id":0,"targets":[[85,"click"]],"inputs":[80,81,82,83],"outputs":[84],"backend_fn":true,"js":null,"queue":true,"api_name":"refine_json","api_description":null,"scroll_to_output":false,"show_progress":"full","show_progress_on":null,"batch":false,"max_batch_size":4,"cancels":[],"types":{"generator":false,"cancel":false},"collects_event_data":false,"trigger_after":null,"trigger_only_on_success":false,"trigger_only_on_failure":false,"trigger_mode":"once","show_api":true,"rendered_in":null,"render_id":null,"connection":"sse","time_limit":null,"stream_every":0.5,"like_user_message":false,"event_specific_args":null,"js_implementation":null},{"id":1,"targets":[[91,"click"]],"inputs":[88,89],"outputs":[90],"backend_fn":true,"js":null,"queue":true,"api_name":"validate_json","api_description":null,"scroll_to_output":false,"show_progress":"full","show_progress_on":null,"batch":false,"max_batch_size":4,"cancels":[],"types":{"generator":false,"cancel":false},"collects_event_data":false,"trigger_after":null,"trigger_only_on_success":false,"trigger_only_on_failure":false,"trigger_mode":"once","show_api":true,"rendered_in":null,"render_id":null,"connection":"sse","time_limit":null,"stream_every":0.5,"like_user_message":false,"event_specific_args":null,"js_implementation":null},{"id":2,"targets":[[98,"click"]],"inputs":[94,95,96],"outputs":[97],"backend_fn":true,"js":null,"queue":true,"api_name":"merge_json","api_description":null,"scroll_to_output":false,"show_progress":"full","show_progress_on":null,"batch":false,"max_batch_size":4,"cancels":[],"types":{"generator":false,"cancel":false},"collects_event_data":false,"trigger_after":null,"trigger_only_on_success":false,"trigger_only_on_failure":false,"trigger_mode":"once","show_api":true,"rendered_in":null,"render_id":null,"connection":"sse","time_limit":null,"stream_every":0.5,"like_user_message":false,"event_specific_args":null,"js_implementation":null},{"id":3,"targets":[[103,"click"]],"inputs":[100,101],"outputs":[102],"backend_fn":true,"js":null,"queue":true,"api_name":"flatten_unflatten","api_description":null,"scroll_to_output":false,"show_progress":"full","show_progress_on":null,"batch":false,"max_batch_size":4,"cancels":[],"types":{"generator":false,"cancel":false},"collects_event_data":false,"trigger_after":null,"trigger_only_on_success":false,"trigger_only_on_failure":false,"trigger_mode":"once","show_api":true,"rendered_in":null,"render_id":null,"connection":"sse","time_limit":null,"stream_every":0.5,"like_user_message":false,"event_specific_args":null,"js_implementation":null}],"layout":{"id":77,"children":[{"id":78},{"id":105,"children":[{"id":79,"children":[{"id":86,"children":[{"id":80},{"id":81},{"id":82},{"id":83}]},{"id":84},{"id":85}]},{"id":87,"children":[{"id":88},{"id":89},{"id":92,"children":[{"id":90}]},{"id":91}]},{"id":93,"children":[{"id":94},{"id":95},{"id":96},{"id":97},{"id":98}]},{"id":99,"children":[{"id":100},{"id":104,"children":[{"id":101}]},{"id":102},{"id":103}]}]}]},"username":null,"deep_link_state":"none","current_page":"","root":"https://273b189d911163d97a.gradio.live"};</script><script>window.gradio_api_info = {"named_endpoints":{"/refine_json":{"parameters":[{"label":"Key Value Input","parameter_name":"text","parameter_has_default":false,"parameter_default":null,"type":{"type":"string"},"python_type":{"type":"str","description":""},"component":"Textbox","example_input":"Hello!!"},{"label":"Case Style","parameter_name":"case_style","parameter_has_default":true,"parameter_default":"snake_case","type":{"enum":["snake_case","camelCase","kebab-case","PascalCase"],"title":"Radio","type":"string"},"python_type":{"type":"Literal[\u0027snake_case\u0027, \u0027camelCase\u0027, \u0027kebab-case\u0027, \u0027PascalCase\u0027]","description":""},"component":"Radio","example_input":"snake_case"},{"label":"Remove Nulls","parameter_name":"remove_null","parameter_has_default":true,"parameter_default":false,"type":{"type":"boolean"},"python_type":{"type":"bool","description":""},"component":"Checkbox","example_input":true},{"label":"Flatten JSON","parameter_name":"flatten","parameter_has_default":true,"parameter_default":false,"type":{"type":"boolean"},"python_type":{"type":"bool","description":""},"component":"Checkbox","example_input":true}],"returns":[{"label":"value_84","type":{"type":"string"},"python_type":{"type":"str","description":""},"component":"Code"}],"show_api":true,"description":""},"/validate_json":{"parameters":[{"label":"JSON","parameter_name":"json_text","parameter_has_default":false,"parameter_default":null,"type":{"type":"string"},"python_type":{"type":"str","description":""},"component":"Code","example_input":"print(\u0027Hello World\u0027)"},{"label":"Schema","parameter_name":"schema_text","parameter_has_default":false,"parameter_default":null,"type":{"type":"string"},"python_type":{"type":"str","description":""},"component":"Code","example_input":"print(\u0027Hello World\u0027)"}],"returns":[{"label":"value_90","type":{"type":"string"},"python_type":{"type":"str","description":""},"component":"Textbox"}],"show_api":true,"description":""},"/merge_json":{"parameters":[{"label":"JSON 1","parameter_name":"a","parameter_has_default":false,"parameter_default":null,"type":{"type":"string"},"python_type":{"type":"str","description":""},"component":"Code","example_input":"print(\u0027Hello World\u0027)"},{"label":"JSON 2","parameter_name":"b","parameter_has_default":false,"parameter_default":null,"type":{"type":"string"},"python_type":{"type":"str","description":""},"component":"Code","example_input":"print(\u0027Hello World\u0027)"},{"label":"JSON 3","parameter_name":"c","parameter_has_default":false,"parameter_default":null,"type":{"type":"string"},"python_type":{"type":"str","description":""},"component":"Code","example_input":"print(\u0027Hello World\u0027)"}],"returns":[{"label":"value_97","type":{"type":"string"},"python_type":{"type":"str","description":""},"component":"Code"}],"show_api":true,"description":""},"/flatten_unflatten":{"parameters":[{"label":"parameter_100","parameter_name":"json_text","parameter_has_default":false,"parameter_default":null,"type":{"type":"string"},"python_type":{"type":"str","description":""},"component":"Code","example_input":"print(\u0027Hello World\u0027)"},{"label":"parameter_101","parameter_name":"mode","parameter_has_default":false,"parameter_default":null,"type":{"enum":["Flatten","Unflatten"],"title":"Radio","type":"string"},"python_type":{"type":"Literal[\u0027Flatten\u0027, \u0027Unflatten\u0027]","description":""},"component":"Radio","example_input":"Flatten"}],"returns":[{"label":"value_102","type":{"type":"string"},"python_type":{"type":"str","description":""},"component":"Code"}],"show_api":true,"description":""}},"unnamed_endpoints":{}};</script>
+
+		<link rel="preconnect" href="https://fonts.googleapis.com" />
+		<link
+			rel="preconnect"
+			href="https://fonts.gstatic.com"
+			crossorigin="anonymous"
+		/>
+		<script
+			src="https://cdnjs.cloudflare.com/ajax/libs/iframe-resizer/4.3.1/iframeResizer.contentWindow.min.js"
+			async
+		></script>
+		<script data-gradio-mode>
+			window.__gradio_mode__ = "app";
+			window.iFrameResizer = {
+				autoResize: false,
+				sizeWidth: false
+			};
+			window.parent?.postMessage(
+				{ type: "SET_SCROLLING", enabled: false },
+				"*"
+			);
+		</script>
+		<link rel="manifest" href="/manifest.json" />
+		<script type="module" crossorigin src="./assets/index-DputZZxm.js"></script>
+		<link rel="stylesheet" crossorigin href="./assets/index-CCA5X64I.css">
+	</head>
+
+	<body
+		style="
+			width: 100%;
+			margin: 0;
+			padding: 0;
+			display: flex;
+			flex-direction: column;
+			flex-grow: 1;
+		"
+	>
+		<gradio-app
+			control_page_title="true"
+			embed="false"
+			eager="true"
+			style="display: flex; flex-direction: column; flex-grow: 1"
+		>
+		</gradio-app>
+		<script>
+			const ce = document.getElementsByTagName("gradio-app");
+
+			if (ce[0]) {
+				ce[0].addEventListener("domchange", () => {
+					document.body.style.padding = "0";
+				});
+				document.body.style.padding = "0";
+			}
+		</script>
+	</body>
+</html>
